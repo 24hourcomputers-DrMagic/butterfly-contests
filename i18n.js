@@ -4,5 +4,5 @@ const I18N={lang:'en',d:{},en:{},
  pick(){const q=new URLSearchParams(location.search).get('lang');const s=JSON.parse(localStorage.getItem('clw')||'{}').settings||{};
   const c=[q,s.lang,...(navigator.languages||[navigator.language])].filter(Boolean).map(x=>x.slice(0,2).toLowerCase());return c.find(x=>LANGS[x])||'en'},
  async load(l){l=LANGS[l]?l:'en';this.en=await (await fetch('i18n/en.json')).json();this.d=l==='en'?this.en:await (await fetch('i18n/'+l+'.json')).json();this.lang=l;
-  document.documentElement.lang=l;document.documentElement.dir=RTL.includes(l)?'rtl':'ltr';document.querySelectorAll('[data-i18n]').forEach(e=>e.textContent=t(e.dataset.i18n));document.title=t('headline')}};
+  document.documentElement.lang=l;document.documentElement.dir=RTL.includes(l)?'rtl':'ltr';document.querySelectorAll('[data-i18n]').forEach(e=>e.textContent=t(e.dataset.i18n));document.title='Butterfly — '+t('headline')}};
 const t=k=>I18N.d[k]||I18N.en[k]||k;window.I18N=I18N;window.t=t;window.LANGS=LANGS;
