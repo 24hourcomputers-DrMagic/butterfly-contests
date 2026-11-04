@@ -1,0 +1,43 @@
+{
+ "packageId": "io.github.drmagic24.butterfly",
+ "host": "24hourcomputers-drmagic.github.io",
+ "name": "Butterfly",
+ "launcherName": "Butterfly",
+ "display": "standalone",
+ "orientation": "portrait",
+ "themeColor": "#2A0F4F",
+ "navigationColor": "#2A0F4F",
+ "backgroundColor": "#2A0F4F",
+ "enableNotifications": false,
+ "startUrl": "/butterfly-contests/index.html?source=twa",
+ "iconUrl": "https://24hourcomputers-drmagic.github.io/butterfly-contests/icons/icon-512.png",
+ "maskableIconUrl": "https://24hourcomputers-drmagic.github.io/butterfly-contests/icons/maskable-512.png",
+ "splashScreenFadeOutDuration": 300,
+ "signingKey": {
+  "path": "./android.keystore",
+  "alias": "android"
+ },
+ "appVersionName": "1.0.0",
+ "appVersionCode": 1,
+ "shortcuts": [],
+ "generatorApp": "bubblewrap-cli",
+ "webManifestUrl": "https://24hourcomputers-drmagic.github.io/butterfly-contests/manifest.webmanifest",
+ "fallbackType": "customtabs",
+ "features": {
+  "playBilling": {
+   "enabled": true
+  }
+ },
+ "alphaDependencies": {
+  "enabled": false
+ },
+ "enableSiteSettingsShortcut": true,
+ "isChromeOSOnly": false,
+ "isMetaQuest": false,
+ "fullScopeUrl": "https://24hourcomputers-drmagic.github.io/butterfly-contests/",
+ "minSdkVersion": 21,
+ "fingerprints": [],
+ "additionalTrustedOrigins": [],
+ "retainedBundles": [],
+ "appVersion": "1.0.0"
+}
