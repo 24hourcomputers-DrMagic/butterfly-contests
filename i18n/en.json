@@ -49,5 +49,11 @@
  "pl_not_country": "The paid plans are not offered in your country yet. The free tier still works where the app is served.",
  "hero_cta": "Click to win",
  "hero_tag": "Your daily dose of free contests. Pick your country, tap in, go.",
- "age_note": "Open only to legal residents of eligible locations who are 18+ (19+ where the age of majority is 19, e.g. BC, NB, NL, NS, NT, NU, YT; AL & NE in the US: 19+). Check each contest's rules."
+ "age_note": "Open only to legal residents of eligible locations who are 18+ (19+ where the age of majority is 19, e.g. BC, NB, NL, NS, NT, NU, YT; AL & NE in the US: 19+). Check each contest's rules.",
+ "pl_sub_web": "Subscribe",
+ "pl_web_note": "Website checkout is in Stripe test mode. After you pay, you return here. Access is unlocked on this device only until server-side verification is added.",
+ "pl_unverified": "Unlocked on this device for testing. Server-side verification (Stripe webhook) is still needed before going live.",
+ "pl_web_billed": "Billed by Stripe. This app never sees your card.",
+ "pl_manage_web": "To cancel a website plan, use the link in your Stripe receipt or email us.",
+ "pl_renew_web": "Plus applicable taxes. Renews automatically until you cancel; access lasts to the end of the paid period. Your first 50 tracked entries are free, with no card and no automatic upgrade."
 }

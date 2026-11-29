@@ -49,5 +49,11 @@
  "pl_not_country": "Die kostenpflichtigen Tarife gibt es in deinem Land noch nicht. Die Gratisversion funktioniert, wo die App angeboten wird.",
  "hero_cta": "Klick zum Gewinnen",
  "hero_tag": "Deine tägliche Portion Gratis-Gewinnspiele. Land wählen, antippen, los.",
- "age_note": "Nur für Personen ab 18 Jahren mit Wohnsitz in teilnahmeberechtigten Ländern (19+, wo die Volljährigkeit bei 19 liegt). Bitte die Teilnahmebedingungen jedes Gewinnspiels prüfen."
+ "age_note": "Nur für Personen ab 18 Jahren mit Wohnsitz in teilnahmeberechtigten Ländern (19+, wo die Volljährigkeit bei 19 liegt). Bitte die Teilnahmebedingungen jedes Gewinnspiels prüfen.",
+ "pl_sub_web": "Abonnieren",
+ "pl_web_note": "Der Website-Checkout läuft im Stripe-Testmodus. Nach der Zahlung kehrst du hierher zurück. Der Zugang wird nur auf diesem Gerät freigeschaltet, bis die Serverprüfung ergänzt ist.",
+ "pl_unverified": "Auf diesem Gerät zum Testen freigeschaltet. Vor dem Live-Gang ist noch eine Serverprüfung (Stripe-Webhook) nötig.",
+ "pl_web_billed": "Abrechnung über Stripe. Die App sieht deine Karte nie.",
+ "pl_manage_web": "Ein auf der Website gekauftes Abo kündigst du über den Link in der Stripe-Quittung oder per E-Mail an uns.",
+ "pl_renew_web": "Zzgl. anfallender Steuern. Verlängert sich automatisch, bis du kündigst; der Zugang gilt bis zum Ende des bezahlten Zeitraums. Deine ersten 50 erfassten Teilnahmen sind gratis, ohne Karte und ohne automatisches Upgrade."
 }

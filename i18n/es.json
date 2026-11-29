@@ -49,5 +49,11 @@
  "pl_not_country": "Los planes de pago aún no se ofrecen en tu país. El nivel gratuito sigue funcionando donde la app está disponible.",
  "hero_cta": "Haz clic para ganar",
  "hero_tag": "Tu dosis diaria de concursos gratis. Elige tu país, toca y adelante.",
- "age_note": "Solo para residentes legales de lugares elegibles mayores de 18 años (19 donde la mayoría de edad es 19). Consulta las bases de cada concurso."
+ "age_note": "Solo para residentes legales de lugares elegibles mayores de 18 años (19 donde la mayoría de edad es 19). Consulta las bases de cada concurso.",
+ "pl_sub_web": "Suscribirse",
+ "pl_web_note": "El pago en el sitio web está en modo de prueba de Stripe. Después de pagar, vuelves aquí. El acceso se desbloquea solo en este dispositivo hasta que se añada la verificación en el servidor.",
+ "pl_unverified": "Desbloqueado en este dispositivo para pruebas. Todavía hace falta la verificación en el servidor (webhook de Stripe) antes de publicar.",
+ "pl_web_billed": "Facturado por Stripe. La app nunca ve tu tarjeta.",
+ "pl_manage_web": "Para cancelar un plan comprado en el sitio web, usa el enlace de tu recibo de Stripe o escríbenos.",
+ "pl_renew_web": "Más impuestos aplicables. Se renueva automáticamente hasta que canceles; el acceso dura hasta el final del período pagado. Tus primeras 50 participaciones registradas son gratis, sin tarjeta y sin cambio automático."
 }
