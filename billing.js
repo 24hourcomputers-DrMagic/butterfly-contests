@@ -2,24 +2,24 @@
 // Uses the Digital Goods API + Payment Request API. Subscriptions (Play Console): monthly_2cad (C$2.00 monthly base plan) and yearly_10cad (C$10.00 annual base plan).
 // Purchases are verified and acknowledged on the server (server/worker-stub.js -> /play/verify), using the Google Play Developer API
 // purchases.subscriptionsv2.get. Unacknowledged purchases are refunded by Google after 3 days, so verify before unlocking.
-// In a normal browser (not the Android TWA), website subscriptions use Stripe Payment Links in TEST MODE only.
+// In a normal browser (not the Android TWA), website subscriptions use live Stripe Payment Links.
 // Never show Stripe inside the Android app/TWA — Play policy requires Google Play Billing there.
 // Success returns to the site with ?stripe=success&plan=...&session_id={CHECKOUT_SESSION_ID}.
-// Local unlock after return is for testing only; a Stripe webhook / server check is required before going live.
-// Do not switch these links to live keys.
+// Local unlock after return still needs a Stripe webhook / server check to be trustworthy.
+// These URLs are the live Payment Links returned by the Stripe API; do not derive them from test_ links.
 const PLAY='https://play.google.com/billing';
 const SKUS={monthly:'monthly_2cad',yearly:'yearly_10cad'};
 const LIST={monthly_2cad:{currency:'CAD',value:'2.00'},yearly_10cad:{currency:'CAD',value:'10.00'}}; // catalog list price, shown only until Play returns real prices
 const SKU=SKUS.monthly;
-const STRIPE_TEST=true; // test Payment Links only; do not replace with live buy.stripe.com URLs
+const STRIPE_WEB=true;
 const STRIPE_LINKS={
-  monthly:'https://buy.stripe.com/test_fZu28t1osedDbQB20f3Nm00',
-  yearly:'https://buy.stripe.com/test_3cI4gBgjm8Tj5sd6gv3Nm01'
+  monthly:'https://buy.stripe.com/aFa8wR0ko1qR4o9dIX3Nm04',
+  yearly:'https://buy.stripe.com/aFabJ3aZ24D36wh6gv3Nm05'
 };
 const VERIFY_URL=window.PLAY_VERIFY_URL||''; // set to the deployed Worker origin, e.g. 'https://clw-api.example.workers.dev/play/verify'
 const Billing={
-  SKU,SKUS,LIST,STRIPE_TEST,STRIPE_LINKS,
-  webCheckout(){return this.STRIPE_TEST&&!this.available()&&!this.isPlay()},
+  SKU,SKUS,LIST,STRIPE_WEB,STRIPE_LINKS,
+  webCheckout(){return this.STRIPE_WEB&&!this.available()&&!this.isPlay()},
   stripeUrl(plan){return this.STRIPE_LINKS[plan]||''},
   fmt(p){try{return new Intl.NumberFormat(document.documentElement.lang||undefined,{style:'currency',currency:p.currency}).format(+p.value)}catch(e){return p.value+' '+p.currency}},
   savings(m,y){if(!m||!y||m.currency!==y.currency)return null;const full=12*+m.value,save=full-+y.value;return save>0?{pct:Math.round(save/full*100),amount:{currency:m.currency,value:save.toFixed(2)}}:null},
